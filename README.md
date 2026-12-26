@@ -2,7 +2,7 @@
 
 Week 4 project of my Full Stack internship. It is a web app where a college admin can manage student and course details.
 
-Live link: (will be added after hosting)
+Live link: https://full-stack-student-management-system-client-ahss.netlify.app
 
 ## What it does
 
